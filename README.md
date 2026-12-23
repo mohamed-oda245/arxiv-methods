@@ -1,5 +1,7 @@
 # arxiv-methods
 
+[![reproduces](https://github.com/mohamed-oda245/arxiv-methods/actions/workflows/reproduce.yml/badge.svg)](https://github.com/mohamed-oda245/arxiv-methods/actions/workflows/reproduce.yml)
+
 What the cs.LG category is actually about, measured rather than asserted.
 
 The script pulls the newest 2,000 submissions in arXiv category `cs.LG` from the
@@ -15,7 +17,7 @@ abstracts with TF-IDF and k-means, and writes a one-page report.
 - Five API pages of 500, sorted by submission date descending, fetched 23 December 2026.
 - The last day is partial: the API returns the newest 2,000 papers, so 22 December stops
   part-way through. Daily bars are counts in the sample, not full daily volume.
-- Raw XML is committed in this repo, so nothing has to be re-fetched to check the numbers. It is not yet in the `data/` folder that `analyze.py` reads, so the numbers cannot be reproduced from this repo until that is fixed.
+- Raw XML is committed in `data/`, and `analyze.py` reads it, so nothing has to be re-fetched: `python analyze.py` regenerates `methods.csv`, `papers.csv`, `summary.json`, `report.html` and `figure.png` byte for byte. Checked on 23 December 2026: a fresh clone plus `pip install scikit-learn matplotlib` reproduced every one of them with no diff. `.github/workflows/reproduce.yml` now re-runs it on every push and fails if any output drifts.
 
 ## What it found
 
