@@ -69,4 +69,4 @@ those are the authors' own text, redistributed under the
 attribution to arXiv and to the authors. Titles quoted in the report are attributed to their
 papers by arXiv ID in `papers.csv`.
 
-Live demo: there is no hosted copy yet; `report.html` is self-contained apart from `figure.png`.
+Live demo: https://mohamed-oda245.github.io/arxiv-methods/report.html — `report.html` is self-contained apart from `figure.png`.
