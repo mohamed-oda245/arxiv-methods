@@ -1,0 +1,242 @@
+{
+ "window": "2026-12-13 to 2026-12-22",
+ "papers": 2000,
+ "methods": [
+  [
+   "LLM / language model",
+   312,
+   15.6
+  ],
+  [
+   "Agents",
+   241,
+   12.05
+  ],
+  [
+   "Reinforcement learning",
+   226,
+   11.3
+  ],
+  [
+   "Theory / optimisation",
+   220,
+   11.0
+  ],
+  [
+   "Transformer",
+   175,
+   8.75
+  ],
+  [
+   "Compression / quantisation",
+   169,
+   8.45
+  ],
+  [
+   "Multimodal / VLM",
+   133,
+   6.65
+  ],
+  [
+   "Diffusion",
+   129,
+   6.45
+  ],
+  [
+   "Retrieval / RAG",
+   82,
+   4.1
+  ],
+  [
+   "Graph neural network",
+   48,
+   2.4
+  ],
+  [
+   "Federated learning",
+   34,
+   1.7
+  ],
+  [
+   "Preference tuning",
+   12,
+   0.6
+  ]
+ ],
+ "framing": [
+  [
+   "Benchmark / evaluation",
+   512,
+   25.6
+  ],
+  [
+   "Safety / alignment",
+   170,
+   8.5
+  ],
+  [
+   "Time series / forecasting",
+   130,
+   6.5
+  ],
+  [
+   "Interpretability",
+   101,
+   5.05
+  ]
+ ],
+ "clusters": [
+  {
+   "size": 329,
+   "share": 16.4,
+   "terms": [
+    "features",
+    "accuracy",
+    "foundation",
+    "representations",
+    "feature",
+    "fine"
+   ],
+   "examples": [
+    "Uncovering Multilingual Forward-Pass Representation Dynamics across LLMs",
+    "Self-supervised deep learning methods for medical image analysis",
+    "Confidence-Guided Candidate Elimination and Cross-Stage Dense Routing for Convolutional Differentiable Logic Networks"
+   ],
+   "label": "features, accuracy, foundation",
+   "id": 0
+  },
+  {
+   "size": 302,
+   "share": 15.1,
+   "terms": [
+    "finite",
+    "gaussian",
+    "error",
+    "noise",
+    "gradient",
+    "order"
+   ],
+   "examples": [
+    "Mitigating Min-Backup Bias in Bellman-Learned Heuristics via Double and Topology-Aware Backup",
+    "WrapMin: Adaptive Order Reduction for Neural-Network Verification",
+    "Sharpness-Regularized Gradient Descent: A Framework that Explicitly Promotes Flatness --- at No Additional Cost"
+   ],
+   "label": "finite, gaussian, error",
+   "id": 1
+  },
+  {
+   "size": 302,
+   "share": 15.1,
+   "terms": [
+    "error",
+    "points",
+    "trained",
+    "held",
+    "label",
+    "single"
+   ],
+   "examples": [
+    "Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error",
+    "Length Feedback and Reversed Sample Rankings in Direct Preference Optimization",
+    "Digit-Budget Quantization: Cheap Weights for Hardwired Language Models"
+   ],
+   "label": "error, points, trained",
+   "id": 2
+  },
+  {
+   "size": 296,
+   "share": 14.8,
+   "terms": [
+    "graph",
+    "framework",
+    "structure",
+    "energy",
+    "scale",
+    "aware"
+   ],
+   "examples": [
+    "ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints",
+    "Stabilizing Column Generation via Dual Solution Prediction and Refinement",
+    "A simple and interpretable parameterization route to more accurate density functionals"
+   ],
+   "label": "graph, framework, structure",
+   "id": 3
+  },
+  {
+   "size": 285,
+   "share": 14.2,
+   "terms": [
+    "policy",
+    "agents",
+    "reinforcement",
+    "agent",
+    "action",
+    "rl"
+   ],
+   "examples": [
+    "Safety Verification of Additive Tree Ensemble Policies via Symbolic Search",
+    "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+    "Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents"
+   ],
+   "label": "policy, agents, reinforcement",
+   "id": 4
+  },
+  {
+   "size": 240,
+   "share": 12.0,
+   "terms": [
+    "token",
+    "memory",
+    "tokens",
+    "attention",
+    "kv",
+    "language"
+   ],
+   "examples": [
+    "TanPPO: 4-Bit Reinforcement Learning for Diffusion Models",
+    "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
+    "MSFC: Learning Utility-Aware Context Selection for Tool Calling in Large Language Models"
+   ],
+   "label": "token, memory, tokens",
+   "id": 5
+  },
+  {
+   "size": 143,
+   "share": 7.2,
+   "terms": [
+    "series",
+    "time series",
+    "forecasting",
+    "time",
+    "com",
+    "https github"
+   ],
+   "examples": [
+    "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+    "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+    "Utility-Aware Adaptive Expert Routing for Multimodal Sentiment Analysis"
+   ],
+   "label": "series, time series, forecasting",
+   "id": 6
+  },
+  {
+   "size": 103,
+   "share": 5.2,
+   "terms": [
+    "log",
+    "regret",
+    "sqrt",
+    "bound",
+    "optimal",
+    "algorithm"
+   ],
+   "examples": [
+    "The Regular Algorithmic Capacity of the Binary Perceptron",
+    "Nearly Optimal Online PCA with Linear Memory",
+    "Quadratic lower bounds for recursive teaching, no-clash teaching and stable sample compression"
+   ],
+   "label": "log, regret, sqrt",
+   "id": 7
+  }
+ ]
+}

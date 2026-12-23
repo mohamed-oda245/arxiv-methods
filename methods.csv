@@ -1,0 +1,13 @@
+method,papers,share_pct
+"LLM / language model",312,15.6
+"Agents",241,12.1
+"Reinforcement learning",226,11.3
+"Theory / optimisation",220,11.0
+"Transformer",175,8.8
+"Compression / quantisation",169,8.4
+"Multimodal / VLM",133,6.7
+"Diffusion",129,6.5
+"Retrieval / RAG",82,4.1
+"Graph neural network",48,2.4
+"Federated learning",34,1.7
+"Preference tuning",12,0.6
