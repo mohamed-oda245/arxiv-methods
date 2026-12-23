@@ -15,7 +15,7 @@ abstracts with TF-IDF and k-means, and writes a one-page report.
 - Five API pages of 500, sorted by submission date descending, fetched 23 December 2026.
 - The last day is partial: the API returns the newest 2,000 papers, so 22 December stops
   part-way through. Daily bars are counts in the sample, not full daily volume.
-- Raw XML is committed in `data/`, so nothing has to be re-fetched to check the numbers.
+- Raw XML is committed in this repo, so nothing has to be re-fetched to check the numbers. It is not yet in the `data/` folder that `analyze.py` reads, so the numbers cannot be reproduced from this repo until that is fixed.
 
 ## What it found
 
@@ -50,7 +50,7 @@ series/time-series/forecasting 143, log/regret/bound 103.
 python3 analyze.py        # needs numpy, scikit-learn, matplotlib
 ```
 
-The analysis reads only the committed XML; only `fetch.sh` touches the network.
+The analysis reads only the committed XML; only `fetch.sh` touches the network. The XML is currently committed outside `data/`, so this command does not run until the files are moved there.
 
 ## What this does not do
 
